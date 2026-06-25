@@ -448,7 +448,7 @@
                 </button>
                 <div>
                     <button
-                        class="btn-sm-icon-primary"
+                        class="btn-sm-icon-primary transition-transform duration-100 ease-out active:scale-97"
                         data-tooltip="Check in"
                         data-side="bottom"
                         data-align="start"
@@ -492,7 +492,7 @@
                         </svg>
                     </button>
                     <button
-                        class="btn-sm-icon-primary"
+                        class="btn-sm-icon-primary duration-100 ease-out active:scale-97"
                         data-tooltip="Print Report"
                         data-side="bottom"
                     >
@@ -532,7 +532,7 @@
                         </svg>
                     </button>
                     <button
-                        class="btn-sm-icon-primary"
+                        class="btn-sm-icon-primary duration-100 ease-out active:scale-97"
                         data-tooltip="Check out"
                         data-side="bottom"
                         data-align="end"
@@ -640,7 +640,7 @@
                                 <h2 class="font-semibold">Rooms Overview</h2>
                                 <a
                                     href="#"
-                                    class="btn-outline border-slate-300"
+                                    class="btn-outline border-slate-300 duration-100 ease-out active:scale-97"
                                 >
                                     Planner
                                     <svg
@@ -711,7 +711,7 @@
                             <div class="flex justify-between items-center mb-4">
                                 <h2 class="font-semibold">Traces</h2>
                                 <button
-                                    class="btn-outline border-slate-300"
+                                    class="btn-outline border-slate-300 duration-100 ease-out active:scale-97"
                                     @click="isSheetOpen = true; openNewSheet('note')"
                                 >
                                     Add note
@@ -945,7 +945,7 @@
                         <!--Room Occupancy-->
                         <div class="border bg-slate-50 rounded-md">
                             <div
-                                class="flex justify-between items-center px-4 pt-4"
+                                class="flex justify-between items-center px-4 pt-"
                             >
                                 <div>
                                     <h2 class="font-semibold">
@@ -954,7 +954,9 @@
                                     <p class="">Highest on 8pm</p>
                                 </div>
 
-                                <button class="btn-outline border-slate-300">
+                                <button
+                                    class="btn-outline border-slate-300 duration-100 ease-out active:scale-97"
+                                >
                                     All hours
                                     <svg
                                         width="24"
@@ -1002,7 +1004,7 @@
                                 <h2 class="font-semibold">To-dos</h2>
 
                                 <button
-                                    class="btn-outline border-slate-300"
+                                    class="btn-outline border-slate-300 duration-100 ease-out active:scale-97"
                                     @click="isSheetOpen = true; currentView = 'new-todo'; onResetEditingItem()"
                                 >
                                     New todo
@@ -1116,7 +1118,9 @@
                         <div class="border bg-slate-50 rounded-md p-4">
                             <div class="flex justify-between items-center mb-5">
                                 <h2 class="font-semibold">Recent Activities</h2>
-                                <button class="btn-outline border-slate-300">
+                                <button
+                                    class="btn-outline border-slate-300 duration-100 ease-out active:scale-97"
+                                >
                                     View all
                                     <svg
                                         width="24"
@@ -1220,7 +1224,7 @@
                                 ></h2>
                                 <button
                                     @click="isSheetOpen = false; onResetEditingItem()"
-                                    class="btn-icon-outline border-slate-300"
+                                    class="btn-icon-outline border-slate-300 duration-100 ease-out active:scale-97"
                                 >
                                     <svg
                                         width="24"
@@ -1258,11 +1262,6 @@
                                         class="space-y-4"
                                         @submit.prevent="saveItem()"
                                     >
-                                        <!--<label
-                                            class="block text-sm font-medium text-slate-600"
-                                            x-text="currentView === 'edit-todo' ? 'Edit Operational Task' : 'Edit Document Log'"
-                                        ></label>-->
-
                                         <div
                                             class="relative w-full"
                                             x-data="{
@@ -1375,12 +1374,14 @@
                         >
                             <button
                                 @click="deleteItem(editingItem.id)"
-                                class="btn-ghost"
+                                class="btn-ghost duration-100 ease-out active:scale-97"
                                 x-text="currentView.startsWith('new-') ? 'Cancel' : 'Delete'"
                             ></button>
-                            <button @click="saveItem()" class="btn">
-                                Save Changes
-                            </button>
+                            <button
+                                @click="saveItem()"
+                                class="btn duration-100 ease-out active:scale-97"
+                                x-text="currentView === 'new-todo' ? 'Save task' : currentView === 'new-note' ? 'Save note' : 'Edit note'"
+                            ></button>
                         </div>
                     </div>
                 </div>

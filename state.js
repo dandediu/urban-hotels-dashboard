@@ -933,14 +933,14 @@ window.appState = {
     },
     {
       id: `guest-${2}`,
-      guest: "Leonard Brom",
+      guest: "Marcos N. Borland",
       room: "Room 3",
       entityType: "GUEST",
       status: "IN_HOUSE",
     },
     {
       id: `guest-${3}`,
-      guest: "Leonard Brom",
+      guest: "James Edwards",
       room: "Room 9",
       entityType: "GUEST",
       status: "IN_HOUSE",
@@ -949,7 +949,7 @@ window.appState = {
   rooms: [
     {
       id: `room-${1}`,
-      name: "John Palmer",
+      name: "Manon Landry",
       room: "Room 7",
       entityType: "ROOM",
       status: "OCCUPIED",
@@ -957,7 +957,7 @@ window.appState = {
     },
     {
       id: `room-${2}`,
-      name: "Leonard Brom",
+      name: "Mathilda van Die",
       room: "Room 22",
       entityType: "ROOM",
       status: "OCCUPIED",
